@@ -3,7 +3,24 @@ Welcome to the Pokemon-AI-Project wiki!
 # Pokemon-AI-Project
 A rough port of parts of Pokemon Showdown's battle engine to Python for use in a Machine Learning AI project
 
--set gamma to be a value to limit number of moves in future to calculate at each step
+TODO:
+* save/load weights of NN from CSV file
+* modify feed forward to take in weights
+
+ALGORITHM
+* Load in weights from CSV file
+* run a battle using the neural network as a policy maker and save the states of and actions at every step
+* after result of battle (win/lose) update the saved states using a discount factor, gamma, 
+such that earlier decisions have a bigger impact on the weighting
+* repeat for every battle and save outputs to a CSV file
+
+The NEURAL NETWORK
+Inputs:
+* Type of pokemon 
+* moves (24 of them, 1 if pokemon has the move 0 otherwise)
+* status effects of both pokemon
+* buff status (between -6 and 6 for each stat)
+
 
 OUTPUT
 -4 moves and 5 other pokemeons to switch to
