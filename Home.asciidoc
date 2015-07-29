@@ -1,0 +1,14 @@
+Welcome to the Pokemon-AI-Project wiki!
+
+# Pokemon-AI-Project
+A rough port of parts of Pokemon Showdown's battle engine to Python for use in a Machine Learning AI project
+
+-set gamma to be a value to limit number of moves in future to calculate at each step
+
+OUTPUT
+-4 moves and 5 other pokemeons to switch to
+
+ONE lookahead based on action update the neural network
+
+Remember every action and resulting state for every move
+-> then if we back propagate every state based on win/lose and learning factor is affected by if state is earlier or later
