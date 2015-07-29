@@ -4,15 +4,15 @@ Welcome to the Pokemon-AI-Project wiki!
 A rough port of parts of Pokemon Showdown's battle engine to Python for use in a Machine Learning AI project
 
 TODO:
-* sav* e/load weights of NN from CSV file
-* modify feed forward to take in weights
+- save/load weights of NN from CSV file
+- modify feed forward to take in weights
 
 ALGORITHM
-* Load in weights from CSV file
-* run a battle using the neural network as a policy maker and save the states of and actions at every step
-* after result of battle (win/lose) update the saved states using a discount factor, gamma, 
+- Load in weights from CSV file
+- run a battle using the neural network as a policy maker and save the states of and actions at every step
+- after result of battle (win/lose) update the saved states using a discount factor, gamma, 
 such that earlier decisions have a bigger impact on the weighting
-* repeat for every battle and save outputs to a CSV file
+- repeat for every battle and save outputs to a CSV file
 
 The NEURAL NETWORK
 Inputs:
